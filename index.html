@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>বাংলা তারিখ কনভার্টার · Bangla Date Converter</title>
+<meta name="description" content="ইংরেজি তারিখ থেকে বাংলা তারিখ এবং বাংলা থেকে ইংরেজি। বাংলাদেশের সংশোধিত বঙ্গাব্দ অনুযায়ী।">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>বাংলা তারিখ কনভার্টার</h1><p>Bangla ⇄ English date · বাংলাদেশের সংশোধিত পঞ্জিকা (১৪ এপ্রিল = ১ বৈশাখ)</p></header>
+<main>
+<div class="card" id="today" style="font-size:1.1rem"></div>
+<div class="card">
+  <h3 style="margin-top:0">ইংরেজি → বাংলা</h3>
+  <label for="gdate">ইংরেজি তারিখ</label><input id="gdate" type="date">
+  <div class="out" id="r1"></div><div class="err" id="e1"></div>
+</div>
+<div class="card">
+  <h3 style="margin-top:0">বাংলা → ইংরেজি</h3>
+  <div class="grid">
+    <div><label for="bday">তারিখ</label><input id="bday" type="number" min="1" max="31" value="1"></div>
+    <div><label for="bmonth">মাস</label><select id="bmonth"></select></div>
+    <div><label for="byear">বঙ্গাব্দ</label><input id="byear" type="number" value="1433"></div>
+  </div>
+  <div class="out" id="r2"></div><div class="err" id="e2"></div>
+</div>
+<p class="note">নিয়ম (২০১৯-এর সংশোধিত পঞ্জিকা): বৈশাখ–আশ্বিন ৩১ দিন, কার্তিক–মাঘ ও চৈত্র ৩০ দিন, ফাল্গুন ২৯ দিন (ইংরেজি লিপ ইয়ারে ৩০)। আনুষ্ঠানিক প্রয়োজনে সরকারি পঞ্জিকা দেখুন।</p>
+</main>
+<footer>Open source · MIT License</footer>
+<script src="script.js"></script>
+</body></html>
